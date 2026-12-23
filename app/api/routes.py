@@ -1,5 +1,6 @@
 import logging
 from fastapi import APIRouter, UploadFile, File, HTTPException
+from fastapi.concurrency import run_in_threadpool
 from app.services.groq_service import groq_service, ScoresheetError
 from app.utils.chess_utils import validate_moves
 
@@ -24,8 +25,8 @@ async def extract_moves(file: UploadFile = File(...)):
         # Extract moves using Groq
         moves, raw_text = await groq_service.extract_moves_from_image(contents)
         
-        # Validate and process moves
-        processed_moves, fen = validate_moves(moves)
+        # Correct misread moves. In a thread, so a hard sheet does not hold up other visitors.
+        processed_moves, fen = await run_in_threadpool(validate_moves, moves)
         
         return {
             "moves": processed_moves,

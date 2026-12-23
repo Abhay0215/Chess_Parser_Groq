@@ -6,7 +6,7 @@ The high-performance backend for the Chess Parser application, powered by **Fast
 
 -   **AI-Powered Extraction**: Utilizes [Groq's](https://groq.com/) LPU inference engine for lightning-fast text extraction and move interpretation.
 -   **Intelligent Parsing**: Custom logic to clean and format OCR output into standard algebraic notation.
--   **Move Validation**: Integrated with `python-chess` to ensure all extracted moves are legal and valid in the game context.
+-   **Move Correction**: Uses `python-chess` to find the legal game closest to everything that was read, so one misread move does not change the moves after it. Text that fits no legal game is returned as it was read.
 -   **FastAPI Framework**: Built on modern, high-performance Python web framework standards.
 -   **CORS Support**: Configured for seamless integration with the React frontend.
 
