@@ -1,0 +1,26 @@
+{
+  "played": [
+    "c3", "a6", "b4", "c6", "g3", "c5", "Qa4", "f6", "g4", "h5", "Qxa6", "Rxa6",
+    "Bh3", "c4", "d3", "Nh6", "a4", "b5", "axb5", "hxg4", "Nf3", "Rg8", "Bd2", "Qb6",
+    "Nh4", "Qa7", "Ng6", "Rc6", "Bc1", "d6", "Bb2", "Nf5", "Nd2", "Nh4", "Bc1", "Qa8",
+    "e4", "e5", "bxc6", "Nf5", "Nxc4", "Ba6", "Ne3", "Kd8", "O-O", "Bb7", "c7", "Kd7",
+    "f3", "gxh3", "Nh8", "Qa5", "b5", "Nh6", "c4", "Bd5", "Nf5", "Qxc7", "Rb1", "Qd8",
+    "Nxg7", "Qb6", "d4", "Be6", "Ng6", "Kd8", "Nh5", "Rxg6", "Bg5", "Nc6", "Rb3", "Bd5",
+    "Ng3", "Bg8", "Bh4", "Nxd4", "Bxf6", "Kc7", "Be7", "Kb8", "f4", "Nf3", "Kh1", "Ng1",
+    "Bxd6", "Bxd6", "fxe5", "Bc5", "Nf5", "Ne2", "Nd6", "Ng4", "Rf2", "Qa7", "Rb4", "Be6",
+    "Nc8", "Bd4", "Nd6", "Nxh2", "Rb1", "Bf5", "c5", "Be6", "Rxe2", "Bg1", "Nb7", "Qxb7",
+    "c6", "Nf1", "Reb2", "Qxc6", "Ra1", "Nh2", "Rf2", "Nf1", "bxc6", "Bb3", "Rfxf1", "Rf6"
+  ],
+  "read": [
+    "c3", "a6", "b4", "c6", "g3", "c5", "Qa4", "f6", "g4", "h5", "Qxg6", "Rxg6",
+    "Bh3", "c4", "d3", "Nh6", "a4", "b5", "axb5", "hxg4", "Nf3", "Rg8", "Bd2", "Qe6",
+    "Nh4", "Qa7", "Ng6", "Rc6", "Bc1", "d6", "Bb2", "Nf5", "Nd2", "Nh4", "Bc1", "Qa8",
+    "c4", "c5", "bxc6", "Nf5", "Nxc6", "Ba6", "Ne3", "Kd8", "O-O", "Bb7", "c7", "Kd7",
+    "f3", "gxh3", "Nh8", "Qa5", "b5", "Nh6", "c4", "Bd5", "Nf5", "Qxc7", "Rb1", "Qd8",
+    "Nxg7", "Qb6", "d4", "Be6", "Ng6", "Kd8", "Nh5", "Rxg6", "Bg5", "Nc6", "Rb3", "Bd5",
+    "Ng3", "Bgb", "Bh4", "Nxd4", "Bxf6", "Kc7", "Be7", "Kc8", "f4", "Nf3", "Kf1", "Ng1",
+    "Bxd6", "Bxd6", "fxe5", "Bc5", "Nf5", "Ne2", "Nd6", "Ng4", "Rf2", "Qa7", "Rb4", "Be6",
+    "Nc8", "Bd4", "Nd6", "Nxh2", "Rb1", "Bf5", "c5", "Be6", "Rxe2", "Bg1", "Nb7", "Qxb7",
+    "c6", "Nf1", "Reb2", "Qxc6", "Ra1", "Nh2", "Rf2", "Nf1", "bxc6", "Bb3", "Rxf1", "Rf6"
+  ]
+}
