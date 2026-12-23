@@ -59,6 +59,10 @@ The high-performance backend for the Chess Parser application, powered by **Fast
     ```env
     GROQ_API_KEY=gsk_your_actual_api_key_here
     ```
+3.  Optional: choose the Groq model that reads the image. Set this if Groq retires the default in `app/core/config.py`. It must be a model that [accepts images](https://console.groq.com/docs/vision):
+    ```env
+    GROQ_MODEL=vendor/model-name
+    ```
 
 ## 🏃 Running the Application
 
@@ -130,6 +134,17 @@ Extracts chess moves from an uploaded image.
 }
 ```
 
+**Errors:**
+
+The response has a short message for visitors in `detail`. The full reason goes to the server log.
+
+| Status | Meaning |
+| :--- | :--- |
+| `400` | The file is not an image Groq can open. |
+| `413` | The photo is over 7 MB or 33 megapixels. |
+| `429` | Groq's rate limit is reached. |
+| `503` | Reading is unavailable, for example because the model was retired. |
+
 ## 📂 Project Structure
 
 ```
@@ -146,7 +161,7 @@ backend_groq/
 ├── main.py                    # Application entry point
 ├── requirements.txt           # Python dependencies
 ├── start_groq.bat             # Windows startup script
-└── test_groq_backend.py       # Backend test script
+└── tests/                     # Tests and a made-up scoresheet
 ```
 
 ## 🧪 Testing
@@ -154,8 +169,11 @@ backend_groq/
 To run the backend tests:
 
 ```bash
-python test_groq_backend.py
+pip install pytest
+python -m pytest
 ```
+
+One test reads a made-up scoresheet through Groq. It needs `GROQ_API_KEY` and is skipped without it.
 
 ## 🤝 Contributing
 

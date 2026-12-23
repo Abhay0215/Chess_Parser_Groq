@@ -1,7 +1,9 @@
+import logging
 from fastapi import APIRouter, UploadFile, File, HTTPException
-from app.services.groq_service import groq_service
+from app.services.groq_service import groq_service, ScoresheetError
 from app.utils.chess_utils import validate_moves
 
+logger = logging.getLogger(__name__)
 router = APIRouter()
 
 @router.get("/")
@@ -32,8 +34,11 @@ async def extract_moves(file: UploadFile = File(...)):
             "parsed_text": " ".join(processed_moves)
         }
         
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+    except ScoresheetError as e:
+        raise HTTPException(status_code=e.status_code, detail=str(e))
+    except Exception:
+        logger.exception("Could not process a scoresheet")
+        raise HTTPException(status_code=500, detail="Something went wrong while reading the scoresheet. Please try again.")
 
 from pydantic import BaseModel
 
